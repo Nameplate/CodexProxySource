@@ -1,0 +1,6 @@
+/.build/
+/dist/
+/CodexProxy.exe
+/IconGen.exe
+/CodexProxy-macOS-arm64.zip
+__pycache__/
