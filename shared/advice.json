@@ -1,0 +1,25 @@
+[
+  {
+    "Endpoint": "本机端口未监听", "Proxy": "已开启", "WebSocket": ["握手超时", "连接失败"],
+    "Advice": "系统代理指定的本机端口没有程序监听。请打开代理客户端，核对端口后重试。"
+  },
+  { "HTTP": "代理需认证", "Advice": "代理要求身份验证。请先确认代理账号及认证设置。" },
+  { "WebSocket": ["代理需认证 (407)"], "Advice": "代理要求身份验证。请先确认代理账号及认证设置。" },
+  { "WebSocket": ["需登录", "HTTP 401"], "Advice": "请确认 Codex 已登录，登录凭据仍然有效。" },
+  { "WebSocket": ["HTTP 403"], "Advice": "WebSocket 访问被拒。请检查账号权限及代理或网关的访问规则。" },
+  { "WebSocket": ["HTTP 429"], "Advice": "服务端限制了请求。请稍后再试，并检查账号用量。" },
+  { "WebSocketPrefix": "HTTP 5", "Advice": "服务端或网关返回错误。请稍后重试并检查服务状态。" },
+  { "HTTP": "证书或 TLS 异常", "Advice": "请检查网络证书是否受信任，以及代理的 TLS 检查设置。" },
+  { "WebSocket": ["未启用"], "Advice": "当前服务商未启用 WebSocket。请查看 HTTP 检查结果和重连后的报错。" },
+  { "WebSocketPrefix": "握手成功", "HTTP": "可达", "Advice": "握手成功。若仍重连，请检查代理的长连接限制。" },
+  { "WebSocketPrefix": "握手成功", "Advice": "握手成功。请核对 HTTP 检查结果及重连时的报错。" },
+  { "WebSocket": ["握手后立即断开"], "Advice": "握手后连接立即关闭。请检查服务端及代理对 WebSocket 长连接的限制。" },
+  { "Proxy": "已关闭", "Advice": "Codex 未开启跟随系统代理。如需使用，请开启后完全退出并重开 Codex。" },
+  {
+    "HTTP": "可达", "WebSocket": ["握手超时", "连接失败"],
+    "Advice": "HTTP 可达，WebSocket 连接异常。请检查代理分流和网关是否允许 WebSocket 升级。"
+  },
+  { "HTTP": "检查失败", "Advice": "HTTP 检查未通过。请检查网络、代理地址及端口，再确认服务是否可用。" },
+  { "HTTP": "连接超时", "Advice": "HTTP 检查未通过。请检查网络、代理地址及端口，再确认服务是否可用。" },
+  { "Advice": "暂时无法判断重连原因。请核对 Codex 版本，并查看重连后的具体报错。" }
+]
