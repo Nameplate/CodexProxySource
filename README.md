@@ -1,5 +1,7 @@
 # Codex 代理开关
 
+**下载最新版**　[Windows x64（EXE）](https://github.com/Nameplate/CodexProxySource/releases/latest/download/CodexProxy.exe)　·　[macOS Apple 芯片（ZIP）](https://github.com/Nameplate/CodexProxySource/releases/latest/download/CodexProxy-macOS-arm64.zip)　·　[版本说明](https://github.com/Nameplate/CodexProxySource/releases/latest)　·　[MIT 许可](#版权与使用许可)
+
 Codex Proxy 是一款适用于 Windows 和 macOS 的桌面工具。它可以切换 Codex 的「跟随系统代理」选项，检查 HTTP 访问和 WebSocket 握手，并统计最近的重连情况。
 
 工具只修改 Codex 的 `features.respect_system_proxy` 配置项，不会更改系统代理设置，也不提供代理服务。需要使用代理时，请先启动代理客户端并配置好系统代理。
@@ -77,3 +79,11 @@ powershell.exe -NoProfile -File .\build.ps1 -Target all
 ```
 
 构建成功后，两个文件分别位于 `dist/CodexProxy.exe` 和 `dist/CodexProxy-macOS-arm64.zip`。
+
+## 版权与使用许可
+
+版权所有 © 2026 [Nameplate](https://github.com/Nameplate)。本项目独立开发，与 OpenAI 无隶属关系。
+
+本项目的原创代码和文档采用 [MIT 许可证](LICENSE)。你可以使用、复制、修改、分发和商用。分发软件副本或其中的实质性部分时，须保留版权声明和许可声明。软件按原样提供，不附带任何担保。
+
+第三方组件沿用各自的许可证。macOS 应用包的 `Contents/Resources/` 目录中附有 Go（BSD-3-Clause）和 purego（Apache-2.0）的许可文本，文件名分别为 `Go-LICENSE.txt` 和 `Purego-LICENSE.txt`。
